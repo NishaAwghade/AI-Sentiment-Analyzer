@@ -1,0 +1,47 @@
+
+text,sentiment
+I love this product,positive
+This is amazing,positive
+I really enjoyed this experience,positive
+The service is excellent,positive
+I am very happy today,positive
+This is wonderful,positive
+The food tastes delicious,positive
+I like this application,positive
+The movie was fantastic,positive
+I am satisfied with the results,positive
+The experience was great,positive
+This is a beautiful day,positive
+I highly recommend this,positive
+The product works perfectly,positive
+I feel excited about this,positive
+I hate this product,negative
+This is terrible,negative
+I had a horrible experience,negative
+The service is very poor,negative
+I am disappointed,negative
+This is the worst application,negative
+The food tastes awful,negative
+I do not like this,negative
+The movie was boring,negative
+I am unhappy with the results,negative
+The experience was frustrating,negative
+This is a bad day,negative
+I would not recommend this,negative
+The product does not work,negative
+I feel sad about this,negative
+The meeting is scheduled for Monday,neutral
+The package arrived yesterday,neutral
+I purchased a new laptop,neutral
+The office opens at nine,neutral
+Today is December sixteenth,neutral
+The book is on the table,neutral
+I am going to college,neutral
+The train arrives at noon,neutral
+The application has three pages,neutral
+The temperature is twenty degrees,neutral
+My class starts at eight,neutral
+The document contains five sections,neutral
+The shop is located nearby,neutral
+I received your message,neutral
+The computer is switched on,neutral
